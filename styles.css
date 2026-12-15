@@ -478,3 +478,30 @@ footer small {
         padding: 30px 24px;
     }
 }
+
+/* ========================================
+   Homepage article links
+======================================== */
+
+.homepage-article-link {
+    color: var(--green);
+    text-decoration: none;
+}
+
+.homepage-article-link:hover {
+    text-decoration: underline;
+}
+
+.all-articles-link {
+    margin-top: 25px;
+    font: 13px Arial, sans-serif;
+}
+
+.all-articles-link a {
+    color: var(--green);
+    text-decoration: none;
+}
+
+.all-articles-link a:hover {
+    text-decoration: underline;
+}
