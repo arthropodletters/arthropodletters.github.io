@@ -3,6 +3,7 @@
 <html lang="en">
 
 <head>
+
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
@@ -11,7 +12,12 @@
 
     <title>Policies | Arthropod Letters</title>
 
-    <link rel="stylesheet" href="../styles.css">
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/logo-placeholder.png">
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="/styles.css">
+
 </head>
 
 <body>
@@ -20,22 +26,32 @@
     <header class="site-header">
 
         <a class="brand" href="/">
-            <img src="../assets/logo-placeholder.svg"
-                 class="logo"
-                 alt="Arthropod Letters logo">
+
+            <img
+                src="/assets/logo-placeholder.png"
+                class="logo"
+                alt="Arthropod Letters logo"
+            >
 
             <span>
                 <strong>ARTHROPOD LETTERS</strong>
                 <small>Independent Preprint Platform</small>
             </span>
+
         </a>
 
         <nav aria-label="Main navigation">
+
             <a href="/">Home</a>
+
             <a href="/articles/">Articles</a>
+
             <a href="/submit/">Submit</a>
+
             <a href="/about/">About</a>
+
             <a href="/policies/" aria-current="page">Policies</a>
+
         </nav>
 
     </header>
@@ -47,6 +63,7 @@
         <p class="eyebrow">EDITORIAL POLICIES</p>
 
         <h1>Policies</h1>
+
 
         <h2>1. Preprint status</h2>
 
@@ -74,14 +91,13 @@
         <h2>3. Subsequent journal publication</h2>
 
         <p>
-            <strong>Recommended policy:</strong>
-            posting on Arthropod Letters does not automatically transfer
+            Posting on Arthropod Letters does not automatically transfer
             copyright or prevent authors from submitting the work to a
             peer-reviewed journal. Authors must disclose the preprint DOI
             to the target journal and check that journal's current preprint
-            policy. If the platform later adopts an exclusivity rule,
-            it must be clearly explained before submission and must not
-            be presented as a universal restriction on the author's copyright.
+            policy. Any future exclusivity rule must be clearly explained
+            before submission and must not be presented as a universal
+            restriction on the author's copyright.
         </p>
 
 
@@ -141,7 +157,9 @@
 
         <p>
             Questions, correction requests and complaints should be sent to
-            <a href="mailto:YOUR_EDITORIAL_EMAIL">YOUR_EDITORIAL_EMAIL</a>.
+            <a href="mailto:laizhengjiao@gmail.com">
+                laizhengjiao@gmail.com
+            </a>.
         </p>
 
 
@@ -156,28 +174,51 @@
     <!-- Footer -->
     <footer>
 
-        <strong>Arthropod Letters</strong>
-
         <div>
-            <a href="/">Home</a>
-            <a href="/articles/">Articles</a>
-            <a href="/submit/">Submit</a>
-            <a href="/about/">About</a>
-            <a href="/policies/">Policies</a>
+
+            <strong>Arthropod Letters</strong>
+
+            <p>
+                Independent open-access preprint platform.
+            </p>
+
         </div>
 
+
+        <div>
+
+            <a href="/">Home</a>
+
+            <a href="/articles/">Articles</a>
+
+            <a href="/submit/">Submit</a>
+
+            <a href="/about/">About</a>
+
+            <a href="/policies/">Policies</a>
+
+            <a href="mailto:laizhengjiao@gmail.com">Contact</a>
+
+        </div>
+
+
         <small>
-            © <span id="year"></span> Arthropod Letters
+            © <span id="year"></span> Arthropod Letters.
+            Content remains subject to its stated license.
         </small>
 
     </footer>
 
 
+    <!-- Current year -->
     <script>
-        document.getElementById('year').textContent =
+
+        document.getElementById("year").textContent =
             new Date().getFullYear();
+
     </script>
 
 </body>
+
 </html>
 ```
