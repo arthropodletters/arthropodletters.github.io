@@ -1,8 +1,71 @@
 :root{--ink:#17231f;--muted:#64736c;--line:#dfe7e2;--green:#245b48;--pale:#f3f7f4;--paper:#fff;--gold:#b78a43}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Georgia,"Times New Roman",serif}.site-header{max-width:1120px;margin:auto;padding:22px 28px;display:flex;align-items:center;justify-content:space-between;gap:24px;border-bottom:1px solid var(--line);font-family:Arial,sans-serif}.brand{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none}.brand strong{display:block;letter-spacing:.11em;font-size:14px}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:.04em;margin-top:3px}.logo{width:48px;height:48px}nav{display:flex;gap:24px;flex-wrap:wrap}nav a,footer a{color:var(--green);text-decoration:none;font-size:13px;font-family:Arial,sans-serif}
-.hero{position:relative;overflow:hidden;max-width:1120px;margin:24px auto 0;padding:86px 28px 72px;border-radius:8px;background:#142e23;color:#fff}
-.hero::before{content:"";position:absolute;inset:0;background:url("assets/background.png") center/cover no-repeat;opacity:.28;z-index:0}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,rgba(18,44,33,.72),rgba(18,44,33,.48) 72%);z-index:1}
-.hero>*{position:relative;z-index:2}
+
+.hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    max-width: 1120px;
+    margin: 24px auto 0;
+    padding: 86px 28px 72px;
+    border-radius: 8px;
+    background: #142e23;
+    color: #fff;
+}
+
+/* Background image */
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("./assets/background.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.35;
+    z-index: -2;
+}
+
+/* Dark overlay for text readability */
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        110deg,
+        rgba(18, 44, 33, 0.55),
+        rgba(18, 44, 33, 0.25)
+    );
+    z-index: -1;
+}
+
+/* Keep text and buttons above the background */
+.hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    color: #fff;
+}
+
+.hero .lead {
+    color: rgba(255,255,255,0.95);
+}
+
+.hero .eyebrow {
+    color: #e2be7a;
+}
+
+.hero .secondary {
+    border-color: rgba(255,255,255,0.65);
+    color: #fff;
+    background: rgba(255,255,255,0.08);
+}
+
+.hero .secondary:hover {
+    background: rgba(255,255,255,0.18);
+}
+
 .hero h1{color:#fff}
 .hero .lead{color:rgba(255,255,255,.9)}
 .hero .eyebrow{color:#e2be7a}
