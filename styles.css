@@ -5,8 +5,8 @@
     isolation: isolate;
     overflow: hidden;
     max-width: 1120px;
-    margin: 24px auto 0;
-    padding: 86px 28px 72px;
+    margin: 12px auto 0;
+    padding: 45px 40px 45px;
     border-radius: 8px;
     background: #142e23;
     color: #fff;
@@ -46,14 +46,23 @@
 
 .hero h1 {
     color: #fff;
+    margin: 8px 0 12px;
 }
 
 .hero .lead {
     color: rgba(255,255,255,0.95);
+    margin: 0;
+    max-width: 690px;
+    font-size: 20px;
 }
 
 .hero .eyebrow {
     color: #e2be7a;
+    margin: 0;
+}
+
+.hero .actions {
+    margin-top: 22px;
 }
 
 .hero .secondary {
