@@ -1,0 +1,30 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Homepage -->
+  <url>
+    <loc>https://arthropodletters.github.io/</loc>
+  </url>
+
+  <!-- Articles -->
+  <url>
+    <loc>https://arthropodletters.github.io/articles/</loc>
+  </url>
+
+  <!-- Submission -->
+  <url>
+    <loc>https://arthropodletters.github.io/submit/</loc>
+  </url>
+
+  <!-- About -->
+  <url>
+    <loc>https://arthropodletters.github.io/abou/</loc>
+  </url>
+
+  <!-- Policies -->
+  <url>
+    <loc>https://arthropodletters.github.io/policies/</loc>
+  </url>
+
+</urlset>
