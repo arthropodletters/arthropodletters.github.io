@@ -1,77 +1,44 @@
-# Arthropod Letters — starter website
+# Arthropod Letters
 
-## What is included
-- Static GitHub Pages homepage
-- Articles list loaded from `articles.json`
-- Submission landing page with Google Forms placeholders
-- About and starter editorial policies pages
-- Placeholder SVG logo
+**Official Website:** https://arthropodletters.github.io/
 
-## 1. Create GitHub Organization and repository
-Create a GitHub Organization named `ArthropodLetters`, then create a **public** repository named exactly:
-`arthropodletters.github.io`
+Arthropod Letters is an independent open-access preprint platform dedicated to research on arthropods.
 
-Upload all files and folders in this package to the repository root.
+## Platform Overview
 
-## 2. Enable GitHub Pages
-Repository → Settings → Pages → Build and deployment:
-- Source: Deploy from a branch
-- Branch: `main`
-- Folder: `/ (root)`
-Save. The site should appear at https://arthropodletters.github.io/ after deployment.
+- Free and open-access platform.
+- Hosted on GitHub Pages.
+- Manuscript submissions collected through Google Forms.
+- DOI registration and PDF hosting provided by Zenodo.
+- Article information and metadata managed through `articles.json`.
 
-GitHub Free supports Pages for public repositories, including organization sites.
+## Website Structure
 
-## 3. Configure submission
-Create a Google Form with fields such as:
-- Manuscript title
-- Abstract
-- Keywords
-- Corresponding author name and email
-- All authors and affiliations
-- Manuscript category
-- Ethics / permits statement
-- Prior dissemination and journal-submission disclosure
-- Confirmation that all authors approve public posting
-- File upload: manuscript (DOCX preferred; PDF optional)
-- Optional supplementary files
+- `index.html` — Homepage
+- `articles/` — Articles
+- `submit/` — Manuscript submission
+- `about/` — About the platform
+- `policies/` — Editorial policies
+- `articles.json` — Article metadata
+- `assets/` — Images and logos
+- `sitemap.xml` — Search engine sitemap
 
-For file-upload questions, Google requires submitters to sign in to a Google Account. In the Form, choose Send → link / embed HTML, then replace:
-- `YOUR_GOOGLE_FORM_URL` in `submit.html`
-- `YOUR_GOOGLE_FORM_EMBED_URL` in the iframe `src` (use the URL ending in `/viewform?embedded=true`)
+## Submission and Publication
 
-Replace `YOUR_EDITORIAL_EMAIL` everywhere with your editorial contact email.
+1. Authors submit manuscripts through the submission system.
+2. The editorial team screens and formats submissions.
+3. Final PDFs are deposited in Zenodo.
+4. Zenodo assigns a DOI upon publication.
+5. Article information and links are added to the website.
 
-## 4. Publish an article
-1. Screen and format the manuscript.
-2. Create the final PDF.
-3. Upload PDF (and any permitted supplementary files) to Zenodo.
-4. Complete metadata and publish. Zenodo assigns a DOI on publication; you can also reserve a DOI before publication.
-5. Copy the DOI URL and direct PDF file URL from the Zenodo record.
-6. Add one object to `articles.json` using this example:
+## Technical Information
 
-```json
-{
-  "articles": [
-    {
-      "article_number": "Vol. 1 (2026), Article 001",
-      "date": "2026-12-15",
-      "title": "Example title about an arthropod",
-      "authors": ["A. Author", "B. Author"],
-      "abstract": "A concise abstract for the article.",
-      "keywords": ["taxonomy", "Coleoptera", "phylogeny"],
-      "doi": "10.5281/zenodo.0000000",
-      "doi_url": "https://doi.org/10.5281/zenodo.0000000",
-      "pdf_url": "https://zenodo.org/records/0000000/files/example.pdf?download=1"
-    }
-  ]
-}
-```
-Use the exact PDF URL shown by Zenodo for the uploaded file. Do not guess the record ID or filename. Commit the updated JSON file; the article will appear on the homepage.
+Arthropod Letters is built with HTML, CSS and JavaScript and hosted through GitHub Pages. Zenodo provides DOI registration and archival access to published records.
 
-## 5. Important notes
-- Do not upload unpublished submissions or private reviewer correspondence to this public repository.
-- GitHub Pages is a static site; the included form page does not itself receive or store manuscripts. Google Forms is the external intake service.
-- Google Forms file uploads require Google sign-in. For authors who cannot use Google, provide the editorial email alternative.
-- Zenodo is the archival record and DOI destination. Test the exact PDF link in a private/incognito browser before adding it.
-- These policy texts are starter drafts, not legal advice. Decide whether this is a preprint platform or a peer-reviewed journal before claiming journal status.
+## Contact
+
+For manuscript submissions and editorial inquiries, please visit the official website.
+
+---
+
+© Arthropod Letters
